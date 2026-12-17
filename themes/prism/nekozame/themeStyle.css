@@ -1,0 +1,82 @@
+/* nekozame for Prism Launcher. generated from palette.toml by generate.py;
+   edit the palette there. the colors come from theme.json; this only rounds
+   things off and adds the pink focus. */
+
+QToolTip {
+    color: #ffffff;
+    background-color: #433a55;
+    border: 1px solid #ffc0e5;
+    border-radius: 6px;
+    padding: 3px;
+}
+
+QPushButton, QToolButton {
+    border-radius: 6px;
+}
+
+QPushButton {
+    background-color: #685c7f;
+    border: 1px solid #433a55;
+    padding: 4px 12px;
+}
+
+QPushButton:hover {
+    background-color: #8a76a8;
+}
+
+QPushButton:pressed, QPushButton:checked {
+    background-color: #ffc0e5;
+    color: #433a55;
+}
+
+QPushButton:focus {
+    border: 1px solid #ffc0e5;
+}
+
+QPushButton:disabled {
+    color: #b3a7cb;
+    background-color: #4f4562;
+}
+
+QLineEdit, QComboBox, QSpinBox, QPlainTextEdit, QTextEdit {
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    padding: 2px 4px;
+    selection-background-color: #ffc0e5;
+    selection-color: #433a55;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QPlainTextEdit:focus, QTextEdit:focus {
+    border: 1px solid #ffc0e5;
+}
+
+QProgressBar {
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    background-color: #4f4562;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: #ffc0e5;
+    border-radius: 5px;
+}
+
+QToolBar {
+    background-color: #4f4562;
+    border: none;
+}
+
+QStatusBar {
+    background-color: #4f4562;
+}
+
+QMenu {
+    background-color: #4f4562;
+    border: 1px solid #433a55;
+}
+
+QMenu::item:selected {
+    background-color: #ffc0e5;
+    color: #433a55;
+}

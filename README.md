@@ -67,6 +67,7 @@ Everything is in [`themes/`](themes).
 | DankMaterialShell | [`dms/nekozame.json`](themes/dms/nekozame.json) | Settings → Theme & Colors → Custom, or `"currentThemeName": "custom"` and `"customThemeFile"` in `~/.config/dms/settings.json` |
 | Discord | [`discord/nekozame.theme.css`](themes/discord/nekozame.theme.css) | Vencord's themes folder |
 | Heroic Games Launcher | [`heroic/nekozame.css`](themes/heroic/nekozame.css) | Heroic's custom themes folder (Settings → Accessibility → Custom Themes Path), then pick it under Select Theme |
+| Prism Launcher | [`prism/nekozame/`](themes/prism/nekozame/) | copy the folder to Prism's `themes/` folder (macOS: `~/Library/Application Support/PrismLauncher/themes/`, GNU/Linux: `~/.local/share/PrismLauncher/themes/`), then pick nekozame under Theme in Prism's settings |
 | Dark Reader | [`darkreader/nekozame.json`](themes/darkreader/nekozame.json) (off on GitHub and YouTube, which have their own) | Dark Reader → Settings → Advanced → Import Settings |
 | YouTube | [`improvedtube/nekozame.json`](themes/improvedtube/nekozame.json), for [ImprovedTube](https://github.com/code-charity/youtube)'s custom theme | ImprovedTube → Settings → Backup & reset → Import settings (only changes the theme) |
 | Bitwig Studio | [`bitwig/nekozame.bte`](themes/bitwig/nekozame.bte) | load it with the [Bitwig Theme Editor](https://github.com/Berikai/bitwig-theme-editor): see [its readme](themes/bitwig/README.md) |

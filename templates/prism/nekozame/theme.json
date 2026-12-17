@@ -1,0 +1,31 @@
+{
+    "name": "nekozame",
+    "widgets": "Fusion",
+    "qssFilePath": "themeStyle.css",
+    "colors": {
+        "Window": "{{bg}}",
+        "WindowText": "{{fg}}",
+        "Base": "{{panel}}",
+        "AlternateBase": "{{raised}}",
+        "ToolTipBase": "{{deep}}",
+        "ToolTipText": "{{fg}}",
+        "Text": "{{fg}}",
+        "Button": "{{raised}}",
+        "ButtonText": "{{fg}}",
+        "BrightText": "{{pinktext}}",
+        "Link": "{{blue}}",
+        "Highlight": "{{orchid}}",
+        "HighlightedText": "{{deep}}",
+        "fadeAmount": 0.5,
+        "fadeColor": "{{dim}}"
+    },
+    "logColors": {
+        "Launcher": "{{violet}}",
+        "Info": "{{fg}}",
+        "Debug": "{{dim}}",
+        "Warning": "{{butter}}",
+        "Error": "{{error}}",
+        "Fatal": "{{deep}}",
+        "FatalHighlight": "{{error}}"
+    }
+}
