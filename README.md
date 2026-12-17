@@ -42,35 +42,35 @@ Everything is in [`themes/`](themes).
 
 | App | File | Where |
 |---|---|---|
-| Doom Emacs | `emacs/nekozame-theme.el` | `~/.config/doom/themes/`, then `(setq doom-theme 'nekozame)` |
-| Ghostty | `ghostty/nekozame` | `~/.config/ghostty/themes/`, then `theme = nekozame` |
-| KDE Plasma | `kde/nekozame.colors` | `~/.local/share/color-schemes/`, then System Settings → Colors |
-| GTK 3 and 4 (libadwaita) apps | `gtk/gtk-3.0/gtk.css`, `gtk/gtk-4.0/gtk.css` | `~/.config/gtk-3.0/` and `~/.config/gtk-4.0/`, with the dark style on (`gsettings set org.gnome.desktop.interface color-scheme prefer-dark`); for GTK 3, the adw-gtk3-dark theme takes all of it |
-| Qt apps (Kvantum) | `kvantum/nekozame/` | `~/.config/Kvantum/`, then `kvantummanager --set nekozame` and Kvantum as the Qt style |
-| Qt apps outside KDE (qt6ct, qt5ct) | `qt/nekozame.conf` | `~/.config/qt6ct/colors/` (and `qt5ct/colors/`), then pick it in qt6ct |
-| yazi | `yazi/theme.toml` | `~/.config/yazi/theme.toml` |
-| Tauon Music Box | `tauon/nekozame.ttheme` | Tauon's `theme/` folder (see the file), then pick it in Tauon's settings |
-| KDE Plasma style (panel, popups, tooltips, task manager) | `plasma/nekozame/` | `~/.local/share/plasma/desktoptheme/`, then System Settings → Plasma Style |
-| KDE window decorations (round, mac-style buttons) | `aurorae/nekozame/` | `~/.local/share/aurorae/themes/`, then System Settings → Window Decorations; buttons on the left: close, minimize, maximize |
-| The pointer (the trans flag, glossy like the bubble) | `cursors/nekozame/` | `~/.local/share/icons/nekozame-cursors/`, then pick it under Pointers / cursor theme |
-| Steam (Game Mode, Big Picture, its menus, the desktop client) | `steam/nekozame.css` and `steam/nekozame.js` (it swaps the colours Steam sets itself, like Dark Reader) | nekozame os applies both by itself; elsewhere, the CSS Loader version below has the CSS part |
-| Steam through CSS Loader (Decky) | `css-loader/nekozame/` | copy the folder to `~/homebrew/themes/`, then Refresh in CSS Loader |
-| Konsole | `konsole/nekozame.colorscheme` | `~/.local/share/konsole/` |
-| VS Code | `vscode/` | copy the folder to `~/.vscode/extensions/purplekairi1312.nekozame-1.0.0` |
-| btop | `btop/nekozame.theme` | `~/.config/btop/themes/`, then `color_theme = "nekozame"` |
-| cava | `cava/config` | `~/.config/cava/config`, or `cava -p` it |
-| tmux | `tmux/nekozame.conf` | `source-file` it from your tmux.conf |
-| Starship | `starship/starship.toml` | `~/.config/starship.toml` (a full prompt config) |
-| tracker (the satellite map in the terminal) | `tracker/config.toml` | `~/.config/tracker/config.toml`, or copy its `[world_map]` part into yours |
-| OpenWebRX+ (the page and the waterfall) | `openwebrx/nekozame/` | copy the folder to `htdocs/plugins/receiver/` (on Debian, `/usr/lib/python3/dist-packages/htdocs/plugins/receiver/`) and add `Plugins.load("nekozame");` to `init.js` there; it becomes the default, and each browser can still pick another theme |
-| Zen Browser | `zen/userChrome.css`, `zen/userContent.css` (links on pages Dark Reader darkens, GitHub and YouTube in nekozame) | `chrome/` in your profile, with `toolkit.legacyUserProfileCustomizations.stylesheets` on |
-| DankMaterialShell | `dms/nekozame.json` | Settings → Theme & Colors → Custom, or `"currentThemeName": "custom"` and `"customThemeFile"` in `~/.config/dms/settings.json` |
-| Discord | `discord/nekozame.theme.css` | Vencord's themes folder |
-| Heroic Games Launcher | `heroic/nekozame.css` | Heroic's custom themes folder (Settings → Accessibility → Custom Themes Path), then pick it under Select Theme |
-| Dark Reader | `darkreader/nekozame.json` (off on GitHub and YouTube, which have their own) | Dark Reader → Settings → Advanced → Import Settings |
-| YouTube | `improvedtube/nekozame.json`, for [ImprovedTube](https://github.com/code-charity/youtube)'s custom theme | ImprovedTube → Settings → Backup & reset → Import settings (only changes the theme) |
-| Bitwig Studio | `bitwig/nekozame.bte` | load it with the [Bitwig Theme Editor](https://github.com/Berikai/bitwig-theme-editor): see [its readme](themes/bitwig/README.md) |
-| Krita, GIMP, Aseprite | `palettes/nekozame.gpl` | the app's palettes folder |
+| Doom Emacs | [`emacs/nekozame-theme.el`](themes/emacs/nekozame-theme.el) | `~/.config/doom/themes/`, then `(setq doom-theme 'nekozame)` |
+| Ghostty | [`ghostty/nekozame`](themes/ghostty/nekozame) | `~/.config/ghostty/themes/`, then `theme = nekozame` |
+| KDE Plasma | [`kde/nekozame.colors`](themes/kde/nekozame.colors) | `~/.local/share/color-schemes/`, then System Settings → Colors |
+| GTK 3 and 4 (libadwaita) apps | [`gtk/gtk-3.0/gtk.css`](themes/gtk/gtk-3.0/gtk.css), [`gtk/gtk-4.0/gtk.css`](themes/gtk/gtk-4.0/gtk.css) | `~/.config/gtk-3.0/` and `~/.config/gtk-4.0/`, with the dark style on (`gsettings set org.gnome.desktop.interface color-scheme prefer-dark`); for GTK 3, the adw-gtk3-dark theme takes all of it |
+| Qt apps (Kvantum) | [`kvantum/nekozame/`](themes/kvantum/nekozame/) | `~/.config/Kvantum/`, then `kvantummanager --set nekozame` and Kvantum as the Qt style |
+| Qt apps outside KDE (qt6ct, qt5ct) | [`qt/nekozame.conf`](themes/qt/nekozame.conf) | `~/.config/qt6ct/colors/` (and `qt5ct/colors/`), then pick it in qt6ct |
+| yazi | [`yazi/theme.toml`](themes/yazi/theme.toml) | `~/.config/yazi/theme.toml` |
+| Tauon Music Box | [`tauon/nekozame.ttheme`](themes/tauon/nekozame.ttheme) | Tauon's `theme/` folder (see the file), then pick it in Tauon's settings |
+| KDE Plasma style (panel, popups, tooltips, task manager) | [`plasma/nekozame/`](themes/plasma/nekozame/) | `~/.local/share/plasma/desktoptheme/`, then System Settings → Plasma Style |
+| KDE window decorations (round, mac-style buttons) | [`aurorae/nekozame/`](themes/aurorae/nekozame/) | `~/.local/share/aurorae/themes/`, then System Settings → Window Decorations; buttons on the left: close, minimize, maximize |
+| The pointer (the trans flag, glossy like the bubble) | [`cursors/nekozame/`](themes/cursors/nekozame/) | `~/.local/share/icons/nekozame-cursors/`, then pick it under Pointers / cursor theme |
+| Steam (Game Mode, Big Picture, its menus, the desktop client) | [`steam/nekozame.css`](themes/steam/nekozame.css) and [`steam/nekozame.js`](themes/steam/nekozame.js) (it swaps the colours Steam sets itself, like Dark Reader) | nekozame os applies both by itself; elsewhere, the CSS Loader version below has the CSS part |
+| Steam through CSS Loader (Decky) | [`css-loader/nekozame/`](themes/css-loader/nekozame/) | copy the folder to `~/homebrew/themes/`, then Refresh in CSS Loader |
+| Konsole | [`konsole/nekozame.colorscheme`](themes/konsole/nekozame.colorscheme) | `~/.local/share/konsole/` |
+| VS Code | [`vscode/`](themes/vscode/) | copy the folder to `~/.vscode/extensions/purplekairi1312.nekozame-1.0.0` |
+| btop | [`btop/nekozame.theme`](themes/btop/nekozame.theme) | `~/.config/btop/themes/`, then `color_theme = "nekozame"` |
+| cava | [`cava/config`](themes/cava/config) | `~/.config/cava/config`, or `cava -p` it |
+| tmux | [`tmux/nekozame.conf`](themes/tmux/nekozame.conf) | `source-file` it from your tmux.conf |
+| Starship | [`starship/starship.toml`](themes/starship/starship.toml) | `~/.config/starship.toml` (a full prompt config) |
+| tracker (the satellite map in the terminal) | [`tracker/config.toml`](themes/tracker/config.toml) | `~/.config/tracker/config.toml`, or copy its `[world_map]` part into yours |
+| OpenWebRX+ (the page and the waterfall) | [`openwebrx/nekozame/`](themes/openwebrx/nekozame/) | copy the folder to `htdocs/plugins/receiver/` (on Debian, `/usr/lib/python3/dist-packages/htdocs/plugins/receiver/`) and add `Plugins.load("nekozame");` to `init.js` there; it becomes the default, and each browser can still pick another theme |
+| Zen Browser | [`zen/userChrome.css`](themes/zen/userChrome.css), [`zen/userContent.css`](themes/zen/userContent.css) (links on pages Dark Reader darkens, GitHub and YouTube in nekozame) | `chrome/` in your profile, with `toolkit.legacyUserProfileCustomizations.stylesheets` on |
+| DankMaterialShell | [`dms/nekozame.json`](themes/dms/nekozame.json) | Settings → Theme & Colors → Custom, or `"currentThemeName": "custom"` and `"customThemeFile"` in `~/.config/dms/settings.json` |
+| Discord | [`discord/nekozame.theme.css`](themes/discord/nekozame.theme.css) | Vencord's themes folder |
+| Heroic Games Launcher | [`heroic/nekozame.css`](themes/heroic/nekozame.css) | Heroic's custom themes folder (Settings → Accessibility → Custom Themes Path), then pick it under Select Theme |
+| Dark Reader | [`darkreader/nekozame.json`](themes/darkreader/nekozame.json) (off on GitHub and YouTube, which have their own) | Dark Reader → Settings → Advanced → Import Settings |
+| YouTube | [`improvedtube/nekozame.json`](themes/improvedtube/nekozame.json), for [ImprovedTube](https://github.com/code-charity/youtube)'s custom theme | ImprovedTube → Settings → Backup & reset → Import settings (only changes the theme) |
+| Bitwig Studio | [`bitwig/nekozame.bte`](themes/bitwig/nekozame.bte) | load it with the [Bitwig Theme Editor](https://github.com/Berikai/bitwig-theme-editor): see [its readme](themes/bitwig/README.md) |
+| Krita, GIMP, Aseprite | [`palettes/nekozame.gpl`](themes/palettes/nekozame.gpl) | the app's palettes folder |
 
 ## Changing colors
 
