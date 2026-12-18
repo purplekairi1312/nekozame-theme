@@ -1,0 +1,109 @@
+# nekozame for Helix. generated from palette.toml by generate.py; edit the palette there.
+# use it: copy to ~/.config/helix/themes/nekozame.toml, then theme = "nekozame" in config.toml
+
+"ui.background" = { bg = "bg" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "orchid", modifiers = ["bold"] }
+"ui.cursor" = { fg = "deep", bg = "pink" }
+"ui.cursor.primary" = { fg = "deep", bg = "orchid" }
+"ui.cursor.match" = { fg = "orchid", modifiers = ["bold", "underlined"] }
+"ui.cursorline.primary" = { bg = "panel" }
+"ui.selection" = { bg = "region" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.linenr" = "linenum"
+"ui.linenr.selected" = { fg = "orchid", modifiers = ["bold"] }
+"ui.gutter" = { bg = "bg" }
+"ui.statusline" = { fg = "pink", bg = "deep" }
+"ui.statusline.inactive" = { fg = "dim", bg = "panel" }
+"ui.statusline.normal" = { fg = "deep", bg = "orchid", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "deep", bg = "mint", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "deep", bg = "violet", modifiers = ["bold"] }
+"ui.bufferline" = { fg = "dim", bg = "panel" }
+"ui.bufferline.active" = { fg = "deep", bg = "orchid", modifiers = ["bold"] }
+"ui.popup" = { fg = "fg", bg = "panel" }
+"ui.popup.info" = { fg = "fg", bg = "panel" }
+"ui.window" = "selection"
+"ui.help" = { fg = "fg", bg = "panel" }
+"ui.menu" = { fg = "fg", bg = "panel" }
+"ui.menu.selected" = { fg = "deep", bg = "orchid" }
+"ui.menu.scroll" = { fg = "orchid", bg = "raised" }
+"ui.virtual.whitespace" = "raised"
+"ui.virtual.ruler" = { bg = "panel" }
+"ui.virtual.indent-guide" = "raised"
+"ui.virtual.inlay-hint" = { fg = "dim", modifiers = ["italic"] }
+"ui.virtual.jump-label" = { fg = "deep", bg = "butter", modifiers = ["bold"] }
+
+"comment" = { fg = "comment", modifiers = ["italic"] }
+"keyword" = "violet"
+"keyword.control" = "violet"
+"function" = "blue"
+"function.builtin" = "blue"
+"function.macro" = "orchid"
+"type" = "cyan"
+"type.builtin" = "cyan"
+"constructor" = "cyan"
+"string" = "mint"
+"string.special" = "green"
+"constant" = "peach"
+"constant.numeric" = "butter"
+"constant.character.escape" = "orchid"
+"variable" = "lavender"
+"variable.builtin" = "rose"
+"variable.parameter" = "pink"
+"variable.other.member" = "lavender"
+"operator" = "lavender"
+"punctuation" = "muted"
+"attribute" = "butter"
+"namespace" = "rose"
+"tag" = "orchid"
+"label" = "orchid"
+"special" = "cyan"
+
+"markup.heading" = { fg = "orchid", modifiers = ["bold"] }
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "link", modifiers = ["underlined"] }
+"markup.link.text" = "blue"
+"markup.list" = "orchid"
+"markup.quote" = { fg = "comment", modifiers = ["italic"] }
+"markup.raw" = "mint"
+
+"diff.plus" = "green"
+"diff.minus" = "error"
+"diff.delta" = "butter"
+
+"error" = "error"
+"warning" = "butter"
+"info" = "blue"
+"hint" = "mint"
+"diagnostic.error" = { underline = { color = "error", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "butter", style = "curl" } }
+"diagnostic.info" = { underline = { color = "blue", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "mint", style = "curl" } }
+
+[palette]
+bg = "#5a4f6e"
+panel = "#4f4562"
+deep = "#433a55"
+raised = "#685c7f"
+selection = "#8a76a8"
+region = "#7c6a9a"
+linenum = "#a094b8"
+dim = "#b3a7cb"
+fg = "#ffffff"
+muted = "#e8def5"
+comment = "#d8cdec"
+lavender = "#f1e6ff"
+orchid = "#ffc0e5"
+pink = "#ffd4ee"
+rose = "#ffc0d2"
+link = "#ffc6ea"
+error = "#ffb3c8"
+violet = "#e3ccff"
+blue = "#b8e4ff"
+cyan = "#b8f5f2"
+mint = "#c8f7dc"
+green = "#dcf8bc"
+butter = "#fff1b0"
+peach = "#ffd2b8"
