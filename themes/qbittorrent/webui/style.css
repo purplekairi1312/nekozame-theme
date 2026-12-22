@@ -1,0 +1,133 @@
+
+/* ---------------------------------------------------------------------------
+   nekozame for the qBittorrent web page. generated from palette.toml by
+   generate.py; edit the palette there. added to the end of the page's own
+   style.css by ./install, so it wins over the stock colors.
+   --------------------------------------------------------------------------- */
+:root,
+:root.dark {
+    --color-accent-blue: #ffc0e5;
+    --color-text-blue: #b8e4ff;
+    --color-text-orange: #fff1b0;
+    --color-text-red: #ffb3c8;
+    --color-text-green: #c8f7dc;
+    /* "white" is the text that sits on the accent color: dark on pink here */
+    --color-text-white: #433a55;
+    --color-text-disabled: #b3a7cb;
+    --color-text-default: #ffd9ef;
+    --color-background-primary: #5a4f6e;
+    --color-background-blue: #ffc0e5;
+    --color-background-popup: #4f4562;
+    --color-background-default: #4f4562;
+    --color-background-hover: #ffd4ee;
+    --color-border-blue: #ffd1ec;
+    --color-border-default: #433a55;
+    /* icons on a hovered (pink) item: dark */
+    --color-icon-hover: brightness(0) invert(24%);
+    color-scheme: dark;
+    accent-color: #ffc0e5;
+    scrollbar-color: #8a76a8 #4f4562;
+
+    & #torrentTrackersTableDiv tr {
+        --color-tracker-disabled: #b3a7cb;
+        --color-tracker-not-contacted: #fff1b0;
+        --color-tracker-working: #c8f7dc;
+        --color-tracker-updating: #b8e4ff;
+        --color-tracker-not-working: #ffb3c8;
+    }
+}
+
+::selection {
+    background-color: #ffc0e5;
+    color: #433a55;
+}
+
+a,
+:link,
+:visited {
+    color: #b8e4ff;
+}
+
+input,
+select,
+textarea,
+button {
+    accent-color: #ffc0e5;
+}
+
+input[type="text"],
+input[type="search"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    background-color: #5a4f6e;
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    color: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #ffc0e5;
+    outline: none;
+}
+
+button,
+input[type="button"],
+input[type="submit"] {
+    background-color: #685c7f;
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    color: #ffffff;
+    padding: 3px 10px;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background-color: #ffd4ee;
+    color: #433a55;
+}
+
+button:disabled,
+input:disabled,
+select:disabled {
+    color: #b3a7cb;
+}
+
+progress,
+.progressbar_wrapper {
+    border-radius: 6px;
+}
+
+.progressbar_dark {
+    background-color: #ffc0e5 !important;
+    color: #433a55 !important;
+}
+
+.progressbar_light {
+    background-color: #4f4562 !important;
+    color: #ffd9ef !important;
+}
+
+a.propButton {
+    border-color: #433a55;
+    border-radius: 6px;
+}
+
+#contextCategoryList img.highlightedCategoryIcon {
+    background-color: #ffd4ee;
+}
+
+.tree li a {
+    color: #ffd9ef !important;
+}
+
+.vsb-main button,
+.vsb-menu {
+    background-color: #5a4f6e;
+    border-color: #433a55;
+    color: #ffffff;
+}

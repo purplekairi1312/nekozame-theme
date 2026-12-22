@@ -1,0 +1,35 @@
+
+/* nekozame: the login page. generated from palette.toml by generate.py. */
+html,
+body {
+    background-color: #5a4f6e;
+    color: #ffd9ef;
+    color-scheme: dark;
+}
+
+.login-input {
+    background-color: #4f4562;
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    color: #ffffff;
+}
+
+.login-input:focus {
+    border-color: #ffc0e5;
+    outline: none;
+}
+
+#loginButton {
+    background-color: #ffc0e5;
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    color: #433a55;
+}
+
+#loginButton:hover {
+    background-color: #ffd4ee;
+}
+
+#error_msg {
+    color: #ffb3c8;
+}

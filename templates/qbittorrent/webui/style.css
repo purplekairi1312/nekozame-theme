@@ -1,0 +1,133 @@
+
+/* ---------------------------------------------------------------------------
+   nekozame for the qBittorrent web page. generated from palette.toml by
+   generate.py; edit the palette there. added to the end of the page's own
+   style.css by ./install, so it wins over the stock colors.
+   --------------------------------------------------------------------------- */
+:root,
+:root.dark {
+    --color-accent-blue: {{orchid}};
+    --color-text-blue: {{blue}};
+    --color-text-orange: {{butter}};
+    --color-text-red: {{error}};
+    --color-text-green: {{mint}};
+    /* "white" is the text that sits on the accent color: dark on pink here */
+    --color-text-white: {{deep}};
+    --color-text-disabled: {{dim}};
+    --color-text-default: {{pinktext}};
+    --color-background-primary: {{bg}};
+    --color-background-blue: {{orchid}};
+    --color-background-popup: {{panel}};
+    --color-background-default: {{panel}};
+    --color-background-hover: {{pink}};
+    --color-border-blue: {{border}};
+    --color-border-default: {{deep}};
+    /* icons on a hovered (pink) item: dark */
+    --color-icon-hover: brightness(0) invert(24%);
+    color-scheme: dark;
+    accent-color: {{orchid}};
+    scrollbar-color: {{selection}} {{panel}};
+
+    & #torrentTrackersTableDiv tr {
+        --color-tracker-disabled: {{dim}};
+        --color-tracker-not-contacted: {{butter}};
+        --color-tracker-working: {{mint}};
+        --color-tracker-updating: {{blue}};
+        --color-tracker-not-working: {{error}};
+    }
+}
+
+::selection {
+    background-color: {{orchid}};
+    color: {{deep}};
+}
+
+a,
+:link,
+:visited {
+    color: {{blue}};
+}
+
+input,
+select,
+textarea,
+button {
+    accent-color: {{orchid}};
+}
+
+input[type="text"],
+input[type="search"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    background-color: {{bg}};
+    border: 1px solid {{deep}};
+    border-radius: 6px;
+    color: {{fg}};
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: {{orchid}};
+    outline: none;
+}
+
+button,
+input[type="button"],
+input[type="submit"] {
+    background-color: {{raised}};
+    border: 1px solid {{deep}};
+    border-radius: 6px;
+    color: {{fg}};
+    padding: 3px 10px;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background-color: {{pink}};
+    color: {{deep}};
+}
+
+button:disabled,
+input:disabled,
+select:disabled {
+    color: {{dim}};
+}
+
+progress,
+.progressbar_wrapper {
+    border-radius: 6px;
+}
+
+.progressbar_dark {
+    background-color: {{orchid}} !important;
+    color: {{deep}} !important;
+}
+
+.progressbar_light {
+    background-color: {{panel}} !important;
+    color: {{pinktext}} !important;
+}
+
+a.propButton {
+    border-color: {{deep}};
+    border-radius: 6px;
+}
+
+#contextCategoryList img.highlightedCategoryIcon {
+    background-color: {{pink}};
+}
+
+.tree li a {
+    color: {{pinktext}} !important;
+}
+
+.vsb-main button,
+.vsb-menu {
+    background-color: {{bg}};
+    border-color: {{deep}};
+    color: {{fg}};
+}

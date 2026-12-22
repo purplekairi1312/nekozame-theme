@@ -49,6 +49,7 @@ for root, _, files in os.walk(os.path.join(HERE, "templates")):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         text = open(src, encoding="utf-8").read()
         open(dst, "w", encoding="utf-8").write(re.sub(r"\{\{(\w+)(?:\|(\w+))?\}\}", fill, text))
+        shutil.copymode(src, dst)  # keep scripts runnable
 
 # swatches for krita, gimp, aseprite and anything else that reads .gpl
 gpl = ["GIMP Palette", "Name: nekozame", "Columns: 5", "# nekozame, purplekairi1312"]

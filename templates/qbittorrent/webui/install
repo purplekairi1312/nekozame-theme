@@ -1,0 +1,49 @@
+#!/bin/sh
+# Build a nekozame copy of qBittorrent's web page, for its "alternative WebUI" setting.
+#
+#   ./install <folder to create> [qBittorrent version, like 5.3.1]
+#
+# It takes qBittorrent's own web page files for that version from its source code,
+# adds the nekozame colors to the end of its style sheets, and keeps the page in
+# dark mode (the colors are made for that). Run it again after a qBittorrent update.
+# Then: Options -> WebUI -> Use alternative WebUI -> the folder.
+set -eu
+here=$(cd "$(dirname "$0")" && pwd)
+out=${1:?where to put the page}
+ver=${2:-}
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+
+if [ -z "$ver" ]; then
+    echo "which qBittorrent version? e.g. ./install $out 5.3.1" >&2
+    exit 1
+fi
+
+git clone -q --depth 1 --branch "release-$ver" --filter=blob:none --sparse \
+    https://github.com/qbittorrent/qBittorrent.git "$tmp/src" 2>/dev/null
+git -C "$tmp/src" sparse-checkout set src/webui/www >/dev/null
+www="$tmp/src/src/webui/www"
+
+for f in private/css/style.css private/css/Window.css public/css/login.css private/scripts/color-scheme.js; do
+    [ -f "$www/$f" ] || { echo "this qBittorrent version has no $f: the page layout changed, nothing was installed" >&2; exit 1; }
+done
+
+cat "$here/style.css" >> "$www/private/css/style.css"
+cat "$here/Window.css" >> "$www/private/css/Window.css"
+cat "$here/login.css" >> "$www/public/css/login.css"
+
+# always dark mode: the stock page whitens its icons only then
+js="$www/private/scripts/color-scheme.js"
+if grep -q 'root.classList.toggle("dark",' "$js"; then
+    sed -i.bak 's|root.classList.toggle("dark",.*|root.classList.add("dark");|' "$js" && rm -f "$js.bak"
+else
+    echo "warning: could not pin dark mode (color-scheme.js changed); pick Dark in the page's own options" >&2
+fi
+
+rm -rf "$out.new"
+mkdir -p "$out.new"
+cp -R "$www/private" "$www/public" "$out.new/"
+echo "$ver" > "$out.new/nekozame-version"
+rm -rf "$out"
+mv "$out.new" "$out"
+echo "nekozame web page for qBittorrent $ver is in $out"

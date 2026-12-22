@@ -1,0 +1,37 @@
+
+/* nekozame: the pop-up windows. generated from palette.toml by generate.py. */
+.mocha {
+    box-shadow: {{deep}} 0 1px 8px;
+    border: 1px solid {{deep}};
+}
+
+.mocha.isFocused {
+    border-color: {{orchid}};
+}
+
+.mochaTitlebar h3 {
+    color: {{pink}};
+}
+
+#windowUnderlay,
+#clock {
+    background: {{panel}};
+}
+
+.modal2 {
+    border-color: {{panel}};
+}
+
+.mocha.no-canvas,
+.mocha.no-canvas .mochaTitlebar {
+    background: {{panel}};
+    border-color: {{deep}};
+}
+
+.mocha.notification {
+    background: {{raised}};
+}
+
+#modalOverlay {
+    background: rgb({{deep|rgb}} / 55%);
+}

@@ -1,0 +1,213 @@
+/* nekozame for qBittorrent (the desktop app). generated from palette.toml by
+   generate.py; edit the palette there. the colors come from config.json; this
+   rounds things off, adds the pink focus and colors the lists. */
+
+QWidget {
+    color: #ffffff;
+    selection-background-color: #ffc0e5;
+    selection-color: #433a55;
+}
+
+QMainWindow, QDialog {
+    background-color: #4f4562;
+}
+
+QTreeView, QListView, QTableView, QListWidget, QTreeWidget, QTextBrowser {
+    background-color: #5a4f6e;
+    alternate-background-color: #4f4562;
+    border: 1px solid #433a55;
+}
+
+QTreeView::item:hover, QListView::item:hover, QTableView::item:hover {
+    background-color: #685c7f;
+}
+
+QTreeView::item:selected, QListView::item:selected, QTableView::item:selected {
+    background-color: #ffc0e5;
+    color: #433a55;
+}
+
+QHeaderView::section {
+    background-color: #4f4562;
+    color: #ffd4ee;
+    border: none;
+    border-right: 1px solid #433a55;
+    border-bottom: 1px solid #433a55;
+    padding: 3px 6px;
+}
+
+QTabWidget::pane {
+    border: 1px solid #433a55;
+}
+
+QTabBar::tab {
+    background-color: #685c7f;
+    color: #ffffff;
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    padding: 4px 12px;
+    margin: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #ffc0e5;
+    color: #433a55;
+}
+
+QCheckBox::indicator:checked, QRadioButton::indicator:checked {
+    background-color: #ffc0e5;
+    border: 1px solid #433a55;
+}
+
+QCheckBox::indicator:unchecked, QRadioButton::indicator:unchecked {
+    background-color: #5a4f6e;
+    border: 1px solid #433a55;
+}
+
+QCheckBox::indicator {
+    border-radius: 3px;
+    width: 12px;
+    height: 12px;
+}
+
+QRadioButton::indicator {
+    border-radius: 6px;
+    width: 12px;
+    height: 12px;
+}
+
+QScrollBar:vertical {
+    background: #4f4562;
+    width: 12px;
+}
+
+QScrollBar:horizontal {
+    background: #4f4562;
+    height: 12px;
+}
+
+QScrollBar::handle {
+    background: #8a76a8;
+    border-radius: 5px;
+    min-height: 24px;
+    min-width: 24px;
+    margin: 1px;
+}
+
+QScrollBar::handle:hover {
+    background: #ffc0e5;
+}
+
+QScrollBar::add-line, QScrollBar::sub-line {
+    width: 0;
+    height: 0;
+}
+
+QScrollBar::add-page, QScrollBar::sub-page {
+    background: none;
+}
+
+QSplitter::handle {
+    background-color: #433a55;
+}
+
+QGroupBox {
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    margin-top: 8px;
+    padding-top: 6px;
+}
+
+QGroupBox::title {
+    color: #ffd4ee;
+    subcontrol-origin: margin;
+    left: 8px;
+}
+
+QMenuBar {
+    background-color: #4f4562;
+}
+
+QMenuBar::item:selected {
+    background-color: #ffc0e5;
+    color: #433a55;
+}
+
+QToolTip {
+    color: #ffffff;
+    background-color: #433a55;
+    border: 1px solid #ffc0e5;
+    border-radius: 6px;
+    padding: 3px;
+}
+
+QPushButton, QToolButton {
+    border-radius: 6px;
+}
+
+QPushButton {
+    background-color: #685c7f;
+    border: 1px solid #433a55;
+    padding: 4px 12px;
+}
+
+QPushButton:hover {
+    background-color: #8a76a8;
+}
+
+QPushButton:pressed, QPushButton:checked {
+    background-color: #ffc0e5;
+    color: #433a55;
+}
+
+QPushButton:focus {
+    border: 1px solid #ffc0e5;
+}
+
+QPushButton:disabled {
+    color: #b3a7cb;
+    background-color: #4f4562;
+}
+
+QLineEdit, QComboBox, QSpinBox, QPlainTextEdit, QTextEdit {
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    padding: 2px 4px;
+    selection-background-color: #ffc0e5;
+    selection-color: #433a55;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QPlainTextEdit:focus, QTextEdit:focus {
+    border: 1px solid #ffc0e5;
+}
+
+QProgressBar {
+    border: 1px solid #433a55;
+    border-radius: 6px;
+    background-color: #4f4562;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: #ffc0e5;
+    border-radius: 5px;
+}
+
+QToolBar {
+    background-color: #4f4562;
+    border: none;
+}
+
+QStatusBar {
+    background-color: #4f4562;
+}
+
+QMenu {
+    background-color: #4f4562;
+    border: 1px solid #433a55;
+}
+
+QMenu::item:selected {
+    background-color: #ffc0e5;
+    color: #433a55;
+}

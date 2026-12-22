@@ -1,0 +1,213 @@
+/* nekozame for qBittorrent (the desktop app). generated from palette.toml by
+   generate.py; edit the palette there. the colors come from config.json; this
+   rounds things off, adds the pink focus and colors the lists. */
+
+QWidget {
+    color: {{fg}};
+    selection-background-color: {{orchid}};
+    selection-color: {{deep}};
+}
+
+QMainWindow, QDialog {
+    background-color: {{panel}};
+}
+
+QTreeView, QListView, QTableView, QListWidget, QTreeWidget, QTextBrowser {
+    background-color: {{bg}};
+    alternate-background-color: {{panel}};
+    border: 1px solid {{deep}};
+}
+
+QTreeView::item:hover, QListView::item:hover, QTableView::item:hover {
+    background-color: {{raised}};
+}
+
+QTreeView::item:selected, QListView::item:selected, QTableView::item:selected {
+    background-color: {{orchid}};
+    color: {{deep}};
+}
+
+QHeaderView::section {
+    background-color: {{panel}};
+    color: {{pink}};
+    border: none;
+    border-right: 1px solid {{deep}};
+    border-bottom: 1px solid {{deep}};
+    padding: 3px 6px;
+}
+
+QTabWidget::pane {
+    border: 1px solid {{deep}};
+}
+
+QTabBar::tab {
+    background-color: {{raised}};
+    color: {{fg}};
+    border: 1px solid {{deep}};
+    border-radius: 6px;
+    padding: 4px 12px;
+    margin: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: {{orchid}};
+    color: {{deep}};
+}
+
+QCheckBox::indicator:checked, QRadioButton::indicator:checked {
+    background-color: {{orchid}};
+    border: 1px solid {{deep}};
+}
+
+QCheckBox::indicator:unchecked, QRadioButton::indicator:unchecked {
+    background-color: {{bg}};
+    border: 1px solid {{deep}};
+}
+
+QCheckBox::indicator {
+    border-radius: 3px;
+    width: 12px;
+    height: 12px;
+}
+
+QRadioButton::indicator {
+    border-radius: 6px;
+    width: 12px;
+    height: 12px;
+}
+
+QScrollBar:vertical {
+    background: {{panel}};
+    width: 12px;
+}
+
+QScrollBar:horizontal {
+    background: {{panel}};
+    height: 12px;
+}
+
+QScrollBar::handle {
+    background: {{selection}};
+    border-radius: 5px;
+    min-height: 24px;
+    min-width: 24px;
+    margin: 1px;
+}
+
+QScrollBar::handle:hover {
+    background: {{orchid}};
+}
+
+QScrollBar::add-line, QScrollBar::sub-line {
+    width: 0;
+    height: 0;
+}
+
+QScrollBar::add-page, QScrollBar::sub-page {
+    background: none;
+}
+
+QSplitter::handle {
+    background-color: {{deep}};
+}
+
+QGroupBox {
+    border: 1px solid {{deep}};
+    border-radius: 6px;
+    margin-top: 8px;
+    padding-top: 6px;
+}
+
+QGroupBox::title {
+    color: {{pink}};
+    subcontrol-origin: margin;
+    left: 8px;
+}
+
+QMenuBar {
+    background-color: {{panel}};
+}
+
+QMenuBar::item:selected {
+    background-color: {{orchid}};
+    color: {{deep}};
+}
+
+QToolTip {
+    color: {{fg}};
+    background-color: {{deep}};
+    border: 1px solid {{orchid}};
+    border-radius: 6px;
+    padding: 3px;
+}
+
+QPushButton, QToolButton {
+    border-radius: 6px;
+}
+
+QPushButton {
+    background-color: {{raised}};
+    border: 1px solid {{deep}};
+    padding: 4px 12px;
+}
+
+QPushButton:hover {
+    background-color: {{selection}};
+}
+
+QPushButton:pressed, QPushButton:checked {
+    background-color: {{orchid}};
+    color: {{deep}};
+}
+
+QPushButton:focus {
+    border: 1px solid {{orchid}};
+}
+
+QPushButton:disabled {
+    color: {{dim}};
+    background-color: {{panel}};
+}
+
+QLineEdit, QComboBox, QSpinBox, QPlainTextEdit, QTextEdit {
+    border: 1px solid {{deep}};
+    border-radius: 6px;
+    padding: 2px 4px;
+    selection-background-color: {{orchid}};
+    selection-color: {{deep}};
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QPlainTextEdit:focus, QTextEdit:focus {
+    border: 1px solid {{orchid}};
+}
+
+QProgressBar {
+    border: 1px solid {{deep}};
+    border-radius: 6px;
+    background-color: {{panel}};
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: {{orchid}};
+    border-radius: 5px;
+}
+
+QToolBar {
+    background-color: {{panel}};
+    border: none;
+}
+
+QStatusBar {
+    background-color: {{panel}};
+}
+
+QMenu {
+    background-color: {{panel}};
+    border: 1px solid {{deep}};
+}
+
+QMenu::item:selected {
+    background-color: {{orchid}};
+    color: {{deep}};
+}
