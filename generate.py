@@ -435,6 +435,15 @@ def png(path, color, size=20):
     open(path, "wb").write(data)
 
 
+# krita: the window colors, the oleo painting palette and the brush bundle (krita.py)
+import krita  # noqa: E402
+krita.build(out, pal)
+
+# blender: its default theme, recoloured (blender.py)
+import blender  # noqa: E402
+blender.build(out, pal)
+
+
 # squares + the readme table. full urls, so they show on sourcehut too
 RAW = "https://raw.githubusercontent.com/purplekairi1312/nekozame-theme/main/assets"
 os.makedirs(os.path.join(HERE, "assets"), exist_ok=True)

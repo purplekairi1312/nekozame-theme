@@ -71,7 +71,10 @@ Everything is in [`themes/`](themes).
 | Dark Reader | [`darkreader/nekozame.json`](themes/darkreader/nekozame.json) (off on GitHub and YouTube, which have their own) | Dark Reader → Settings → Advanced → Import Settings |
 | YouTube | [`improvedtube/nekozame.json`](themes/improvedtube/nekozame.json), for [ImprovedTube](https://github.com/code-charity/youtube)'s custom theme | ImprovedTube → Settings → Backup & reset → Import settings (only changes the theme) |
 | Bitwig Studio | [`bitwig/nekozame.bte`](themes/bitwig/nekozame.bte) | load it with the [Bitwig Theme Editor](https://github.com/Berikai/bitwig-theme-editor): see [its readme](themes/bitwig/README.md) |
-| Krita, GIMP, Aseprite | [`palettes/nekozame.gpl`](themes/palettes/nekozame.gpl) | the app's palettes folder |
+| Blender | [`blender/nekozame.xml`](themes/blender/nekozame.xml) | `~/.config/blender/<version>/scripts/presets/interface_theme/` (on macOS `~/Library/Application Support/Blender/<version>/...`), then Preferences → Themes → pick nekozame from the presets menu |
+| Godot (the editor) | [`godot/nekozame.tet`](themes/godot/nekozame.tet) for the script editor | Godot's `text_editor_themes/` folder, then Editor Settings → Text Editor → Theme → Color Theme: nekozame. For the rest of the editor: Interface → Theme → Color Preset: Custom, Base Color `#5a4f6e`, Accent Color `#ffc0e5`, Contrast 0.25 |
+| Krita (windows, palettes, oil brushes) | [`krita/nekozame.colors`](themes/krita/nekozame.colors), [`krita/nekozame-oleo.bundle`](themes/krita/nekozame-oleo.bundle) | see [its readme](themes/krita/README.md) |
+| GIMP, Aseprite | [`palettes/nekozame.gpl`](themes/palettes/nekozame.gpl), [`palettes/nekozame-oleo.gpl`](themes/palettes/nekozame-oleo.gpl) (shadow-to-light shades for painting) | the app's palettes folder |
 
 ## Changing colors
 
