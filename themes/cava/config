@@ -1,10 +1,14 @@
 ; nekozame for cava. generated from palette.toml by generate.py; edit the palette there.
 ; use it as ~/.config/cava/config, or: cava -p this-file
 [color]
-; bars rise from blue through violet into pink
+; bars rise through the transfeminine flag: blue, pale pink, pink, deep pink
+; in the middle, and back out. these are the flag's own colors, not palette roles.
 gradient = 1
-gradient_count = 4
-gradient_color_1 = '#b8e4ff'
-gradient_color_2 = '#e3ccff'
-gradient_color_3 = '#ffc0e5'
-gradient_color_4 = '#ffd4ee'
+gradient_count = 7
+gradient_color_1 = '#73deff'
+gradient_color_2 = '#ffe2ee'
+gradient_color_3 = '#ffb5d6'
+gradient_color_4 = '#ff8dc0'
+gradient_color_5 = '#ffb5d6'
+gradient_color_6 = '#ffe2ee'
+gradient_color_7 = '#73deff'
