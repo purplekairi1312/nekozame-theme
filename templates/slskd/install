@@ -1,0 +1,68 @@
+#!/bin/sh
+# Put the nekozame colors on slskd's web page.
+#
+#   ./install <slskd's wwwroot folder>
+#
+# wwwroot is the folder with slskd's index.html (in the container image:
+# /slskd/wwwroot). It copies nekozame.css and nekozame.js there and adds them
+# to index.html; nothing else of the page is changed. Run it again after a
+# slskd update. To undo it: ./install --remove <wwwroot>
+#
+# With a container, the page is inside the image, so use a copy of it:
+#
+#   ./install --from-image ghcr.io/slskd/slskd:<version> <folder to create>
+#
+# and mount that folder over /slskd/wwwroot (read-only is fine).
+set -eu
+here=$(cd "$(dirname "$0")" && pwd)
+
+remove=0
+image=
+case "${1:-}" in
+    --remove) remove=1; shift ;;
+    --from-image) image=${2:?which image}; shift 2 ;;
+esac
+www=${1:?slskd\'s wwwroot folder}
+
+if [ -n "$image" ]; then
+    engine=$(command -v podman || command -v docker) || { echo "neither podman nor docker is here" >&2; exit 1; }
+    tmp=$(mktemp -d)
+    c=$("$engine" create "$image")
+    trap '"$engine" rm -f "$c" >/dev/null 2>&1; rm -rf "$tmp"' EXIT
+    "$engine" cp "$c:/slskd/wwwroot" "$tmp/wwwroot"
+    [ -f "$tmp/wwwroot/index.html" ] || { echo "no /slskd/wwwroot/index.html in $image: nothing was installed" >&2; exit 1; }
+    "$0" "$tmp/wwwroot"
+    chmod -R u+rwX,go+rX "$tmp/wwwroot"
+    rm -rf "$www.new"
+    mkdir -p "$(dirname "$www")"
+    mv "$tmp/wwwroot" "$www.new"
+    rm -rf "$www"
+    mv "$www.new" "$www"
+    echo "now mount $www over /slskd/wwwroot"
+    exit 0
+fi
+
+index="$www/index.html"
+[ -f "$index" ] || { echo "$index is not there: give slskd's wwwroot folder" >&2; exit 1; }
+
+# take out what an earlier run added, so running it twice adds it once
+sed -e 's|<script src="./nekozame.js"></script>||' \
+    -e 's|<link href="./nekozame.css" rel="stylesheet">||' "$index" > "$index.nekozame"
+
+if [ "$remove" = 1 ]; then
+    mv "$index.nekozame" "$index"
+    rm -f "$www/nekozame.css" "$www/nekozame.js"
+    echo "nekozame removed from $www"
+    exit 0
+fi
+
+grep -q '</head>' "$index.nekozame" || { rm -f "$index.nekozame"; echo "index.html has no </head>: the page changed, nothing was installed" >&2; exit 1; }
+grep -q '<head>' "$index.nekozame" || { rm -f "$index.nekozame"; echo "index.html has no <head>: the page changed, nothing was installed" >&2; exit 1; }
+
+# the script first (before slskd's own reads the saved theme), the colors last (over slskd's)
+sed -e 's|<head>|<head><script src="./nekozame.js"></script>|' \
+    -e 's|</head>|<link href="./nekozame.css" rel="stylesheet"></head>|' "$index.nekozame" > "$index.nekozame2"
+cp "$here/nekozame.css" "$here/nekozame.js" "$www/"
+mv "$index.nekozame2" "$index"
+rm -f "$index.nekozame"
+echo "nekozame is on slskd's page in $www (reload it in the browser)"

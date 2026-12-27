@@ -1,0 +1,871 @@
+/* nekozame for slskd's web page. generated from palette.toml by generate.py.
+   slskd's dark mode is built on these variables; the rest below is what the
+   variables don't reach. put in place by ./install */
+:root.dark {
+    color-scheme: dark;
+
+    --slskd-primary-background: #5a4f6e;
+    --slskd-secondary-background: #4f4562;
+    --slskd-overlay-background: #4f4562;
+    --slskd-tertiary-background: #685c7f;
+    --slskd-tertiary-border-color: #433a55;
+    --slskd-subtle-background: #685c7f80;
+    --slskd-color: #ffd9ef;
+    --slskd-color-subtle: #b3a7cb;
+    --slskd-hover-background: #685c7f;
+    --slskd-color-inset: #4f4562;
+    --slskd-emphasis-background: #8a76a8;
+    --slskd-chat-color: #b8e4ff;
+    --slskd-self-message-background-color: #685c7f66;
+
+    --smui-site-link-color: #b8e4ff;
+    --smui-card-border-shadow: 0 0 0 1px #433a55;
+    --smui-card-floating-shadow: 0 2px 4px 0 #433a5566, 0 2px 10px 0 #433a5566;
+    --smui-menu-hovered-item-color: #ffffff;
+
+    --smui-table-row-negative-background-color: #ffb3c833;
+    --smui-table-row-negative-border-color: #ffb3c880;
+    --smui-table-row-negative-background-hover-color: #ffb3c855;
+    --smui-table-row-warning-background-color: #fff1b02e;
+    --smui-table-row-warning-border-color: #fff1b080;
+    --smui-table-row-warning-background-hover-color: #fff1b04d;
+
+    --toastify-color-dark: #4f4562;
+    --toastify-text-color-dark: #ffd9ef;
+    --toastify-color-info: #b8e4ff;
+    --toastify-color-success: #c8f7dc;
+    --toastify-color-warning: #fff1b0;
+    --toastify-color-error: #ffb3c8;
+    --toastify-color-progress-dark: #ffc0e5;
+}
+
+/* the page before and around the app */
+.dark body,
+.dark #root,
+.dark .app,
+.dark .pusher,
+.dark .ui.grid,
+.dark .ui.form,
+.dark .ui.form .field > label,
+.dark .ui.checkbox label,
+.dark .ui.checkbox input:focus ~ label,
+.dark .ui.header {
+    color: #ffd9ef;
+}
+
+.dark body,
+.dark #root {
+    background-color: #5a4f6e;
+}
+
+.dark ::selection {
+    background-color: #8a76a8;
+    color: #ffffff;
+}
+
+.dark * {
+    scrollbar-color: #8a76a8 #4f4562;
+}
+
+/* inputs: a dark edge, pink when you are typing in them */
+.dark .ui.input > input,
+.dark .ui.form input,
+.dark .ui.form textarea,
+.dark .ui.selection.dropdown {
+    background-color: #4f4562;
+    border-color: #433a55;
+    color: #ffffff;
+}
+
+.dark .ui.input > input:focus,
+.dark .ui.input.focus > input,
+.dark .ui.form input:focus,
+.dark .ui.form textarea:focus,
+.dark .ui.selection.active.dropdown,
+.dark .ui.selection.dropdown:focus {
+    background-color: #4f4562;
+    border-color: #ffc0e5;
+    color: #ffffff;
+}
+
+.dark .ui.input > input::placeholder,
+.dark .ui.form input::placeholder,
+.dark .ui.form textarea::placeholder,
+.dark .ui.input > input:focus::placeholder {
+    color: #b3a7cb;
+}
+
+.dark .ui.input > i.icon,
+.dark .ui.icon.input > i.icon {
+    color: #e8def5;
+    opacity: 1;
+}
+
+.dark .ui.checkbox label:before,
+.dark .ui.checkbox input:focus ~ label:before,
+.dark .ui.checkbox input:checked ~ label:before,
+.dark .ui.checkbox input:checked:focus ~ label:before,
+.dark .ui.checkbox label:hover::before {
+    background-color: #4f4562;
+    border-color: #a094b8;
+}
+
+.dark .ui.checkbox input:checked ~ label:after,
+.dark .ui.checkbox input:checked:focus ~ label:after,
+.dark .ui.checkbox input:indeterminate ~ label:after {
+    color: #ffc0e5;
+}
+
+.dark .ui.toggle.checkbox label:before,
+.dark .ui.toggle.checkbox input:focus ~ label:before {
+    background-color: #433a55 !important;
+}
+
+.dark .ui.toggle.checkbox input:checked ~ label:before,
+.dark .ui.toggle.checkbox input:checked:focus ~ label:before {
+    background-color: #ffc0e5 !important;
+}
+
+/* lines: tables, dividers, menus */
+.dark .ui.table td,
+.dark .ui.table th,
+.dark .ui.table tr td,
+.dark .ui.celled.table tr td,
+.dark .ui.celled.table tr th {
+    border-color: #433a5580;
+}
+
+.dark .ui.divider,
+.dark .ui.menu,
+.dark .ui.menu .item:before,
+.dark .ui.tabular.menu,
+.dark .ui.tabular.menu .active.item,
+.dark .ui.attached.segment,
+.dark .ui.segment,
+.dark .ui.segments,
+.dark .ui.card,
+.dark .ui.list > .item,
+.dark .ui.modal > .header,
+.dark .ui.modal > .actions {
+    border-color: #433a55;
+}
+
+.dark .ui.divider {
+    border-top-color: #433a55 !important;
+    border-bottom-color: #433a5500 !important;
+}
+
+.dark .ui.raised.segment,
+.dark .ui.raised.segments {
+    box-shadow: 0 2px 4px 0 #433a5566, 0 2px 10px 0 #433a5566;
+}
+
+/* the menu on top and the bar at the bottom */
+.dark .ui.inverted.menu .item,
+.dark .ui.inverted.menu .item > a:not(.ui) {
+    color: #ffffff;
+}
+
+.dark .ui.inverted.menu .active.item,
+.dark .ui.inverted.menu .link.item:hover,
+.dark .ui.inverted.menu a.item:hover,
+.dark .ui.link.inverted.menu .item:hover {
+    background-color: #685c7f;
+    color: #ffffff;
+}
+
+.dark .ui.inverted.menu .active.item > i.icon {
+    color: #ffc0e5;
+}
+
+/* popups, dropdowns, windows over the page */
+.dark .ui.popup,
+.dark .ui.dropdown .menu,
+.dark .ui.dropdown .menu > .item,
+.dark .ui.modal,
+.dark .ui.modal > .header,
+.dark .ui.modal > .content,
+.dark .ui.modal > .actions {
+    background-color: #4f4562;
+    border-color: #433a55;
+    color: #ffd9ef;
+}
+
+.dark .ui.popup:before {
+    background-color: #4f4562;
+    box-shadow: 1px 1px 0 0 #433a55;
+}
+
+.dark .ui.dropdown .menu > .item:hover,
+.dark .ui.dropdown .menu > .selected.item,
+.dark .ui.dropdown .menu > .active.item {
+    background-color: #8a76a8;
+    color: #ffffff;
+}
+
+.dark .ui.dimmer {
+    background-color: #433a55cc;
+}
+
+.dark .ui.inverted.dimmer {
+    background-color: #5a4f6ecc;
+}
+
+.dark .ui.loader:before {
+    border-color: #433a55;
+}
+
+.dark .ui.loader:after {
+    border-color: #ffc0e5 transparent transparent;
+}
+
+.dark .ui.loader,
+.dark .ui.text.loader {
+    color: #ffd9ef;
+}
+
+/* buttons: the plain ones a shade above the page, the colored ones pastel
+   with dark text */
+.dark .ui.button,
+.dark .ui.basic.button,
+.dark .ui.buttons .button {
+    border-color: #433a55;
+}
+
+.dark .ui.button:hover,
+.dark .ui.button:focus {
+    color: #ffffff;
+}
+
+.dark .ui.basic.button,
+.dark .ui.basic.buttons .button {
+    background: transparent;
+    box-shadow: 0 0 0 1px #433a55 inset;
+    color: #ffd9ef !important;
+}
+
+.dark .ui.basic.button:hover,
+.dark .ui.basic.buttons .button:hover {
+    background: #685c7f !important;
+    color: #ffffff !important;
+}
+
+.dark .ui.buttons .or:before {
+    background-color: #4f4562;
+    color: #ffd9ef;
+}
+
+/* semantic ui's own strong colors, each as its pastel */
+.dark .ui.primary.button,
+.dark .ui.pink.button,
+.dark .ui.primary.buttons .button,
+.dark .ui.pink.buttons .button,
+.dark .ui.primary.button:hover,
+.dark .ui.pink.button:hover,
+.dark .ui.primary.button:focus,
+.dark .ui.pink.button:focus,
+.dark .ui.primary.button:active,
+.dark .ui.pink.button:active,
+.dark .ui.primary.active.button,
+.dark .ui.pink.active.button,
+.dark .ui.primary.label,
+.dark .ui.pink.label {
+    background-color: #ffc0e5 !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.primary.button:hover,
+.dark .ui.pink.button:hover,
+.dark .ui.primary.buttons .button:hover,
+.dark .ui.pink.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.primary.icon,
+.dark i.pink.icon,
+.dark i.primary.icons,
+.dark i.pink.icons,
+.dark .ui.primary.header,
+.dark .ui.pink.header,
+.dark .ui.primary.statistic > .value,
+.dark .ui.pink.statistic > .value,
+.dark .ui.statistics .primary.statistic > .value,
+.dark .ui.statistics .pink.statistic > .value,
+.dark .ui.primary.text,
+.dark .ui.pink.text {
+    color: #ffc0e5 !important;
+}
+
+.dark .ui.primary.progress .bar,
+.dark .ui.pink.progress .bar {
+    background-color: #ffc0e5 !important;
+}
+
+.dark .ui.primary.segment:not(.inverted),
+.dark .ui.pink.segment:not(.inverted) {
+    border-top-color: #ffc0e5 !important;
+}
+
+.dark .ui.red.button,
+.dark .ui.negative.button,
+.dark .ui.red.buttons .button,
+.dark .ui.negative.buttons .button,
+.dark .ui.red.button:hover,
+.dark .ui.negative.button:hover,
+.dark .ui.red.button:focus,
+.dark .ui.negative.button:focus,
+.dark .ui.red.button:active,
+.dark .ui.negative.button:active,
+.dark .ui.red.active.button,
+.dark .ui.negative.active.button,
+.dark .ui.red.label,
+.dark .ui.negative.label {
+    background-color: #ffb3c8 !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.red.button:hover,
+.dark .ui.negative.button:hover,
+.dark .ui.red.buttons .button:hover,
+.dark .ui.negative.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.red.icon,
+.dark i.negative.icon,
+.dark i.red.icons,
+.dark i.negative.icons,
+.dark .ui.red.header,
+.dark .ui.negative.header,
+.dark .ui.red.statistic > .value,
+.dark .ui.negative.statistic > .value,
+.dark .ui.statistics .red.statistic > .value,
+.dark .ui.statistics .negative.statistic > .value,
+.dark .ui.red.text,
+.dark .ui.negative.text {
+    color: #ffb3c8 !important;
+}
+
+.dark .ui.red.progress .bar,
+.dark .ui.negative.progress .bar {
+    background-color: #ffb3c8 !important;
+}
+
+.dark .ui.red.segment:not(.inverted),
+.dark .ui.negative.segment:not(.inverted) {
+    border-top-color: #ffb3c8 !important;
+}
+
+.dark .ui.green.button,
+.dark .ui.positive.button,
+.dark .ui.green.buttons .button,
+.dark .ui.positive.buttons .button,
+.dark .ui.green.button:hover,
+.dark .ui.positive.button:hover,
+.dark .ui.green.button:focus,
+.dark .ui.positive.button:focus,
+.dark .ui.green.button:active,
+.dark .ui.positive.button:active,
+.dark .ui.green.active.button,
+.dark .ui.positive.active.button,
+.dark .ui.green.label,
+.dark .ui.positive.label {
+    background-color: #c8f7dc !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.green.button:hover,
+.dark .ui.positive.button:hover,
+.dark .ui.green.buttons .button:hover,
+.dark .ui.positive.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.green.icon,
+.dark i.positive.icon,
+.dark i.green.icons,
+.dark i.positive.icons,
+.dark .ui.green.header,
+.dark .ui.positive.header,
+.dark .ui.green.statistic > .value,
+.dark .ui.positive.statistic > .value,
+.dark .ui.statistics .green.statistic > .value,
+.dark .ui.statistics .positive.statistic > .value,
+.dark .ui.green.text,
+.dark .ui.positive.text {
+    color: #c8f7dc !important;
+}
+
+.dark .ui.green.progress .bar,
+.dark .ui.positive.progress .bar {
+    background-color: #c8f7dc !important;
+}
+
+.dark .ui.green.segment:not(.inverted),
+.dark .ui.positive.segment:not(.inverted) {
+    border-top-color: #c8f7dc !important;
+}
+
+.dark .ui.olive.button,
+.dark .ui.olive.buttons .button,
+.dark .ui.olive.button:hover,
+.dark .ui.olive.button:focus,
+.dark .ui.olive.button:active,
+.dark .ui.olive.active.button,
+.dark .ui.olive.label {
+    background-color: #dcf8bc !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.olive.button:hover,
+.dark .ui.olive.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.olive.icon,
+.dark i.olive.icons,
+.dark .ui.olive.header,
+.dark .ui.olive.statistic > .value,
+.dark .ui.statistics .olive.statistic > .value,
+.dark .ui.olive.text {
+    color: #dcf8bc !important;
+}
+
+.dark .ui.olive.progress .bar {
+    background-color: #dcf8bc !important;
+}
+
+.dark .ui.olive.segment:not(.inverted) {
+    border-top-color: #dcf8bc !important;
+}
+
+.dark .ui.yellow.button,
+.dark .ui.yellow.buttons .button,
+.dark .ui.yellow.button:hover,
+.dark .ui.yellow.button:focus,
+.dark .ui.yellow.button:active,
+.dark .ui.yellow.active.button,
+.dark .ui.yellow.label {
+    background-color: #fff1b0 !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.yellow.button:hover,
+.dark .ui.yellow.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.yellow.icon,
+.dark i.yellow.icons,
+.dark .ui.yellow.header,
+.dark .ui.yellow.statistic > .value,
+.dark .ui.statistics .yellow.statistic > .value,
+.dark .ui.yellow.text {
+    color: #fff1b0 !important;
+}
+
+.dark .ui.yellow.progress .bar {
+    background-color: #fff1b0 !important;
+}
+
+.dark .ui.yellow.segment:not(.inverted) {
+    border-top-color: #fff1b0 !important;
+}
+
+.dark .ui.orange.button,
+.dark .ui.orange.buttons .button,
+.dark .ui.orange.button:hover,
+.dark .ui.orange.button:focus,
+.dark .ui.orange.button:active,
+.dark .ui.orange.active.button,
+.dark .ui.orange.label {
+    background-color: #ffd2b8 !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.orange.button:hover,
+.dark .ui.orange.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.orange.icon,
+.dark i.orange.icons,
+.dark .ui.orange.header,
+.dark .ui.orange.statistic > .value,
+.dark .ui.statistics .orange.statistic > .value,
+.dark .ui.orange.text {
+    color: #ffd2b8 !important;
+}
+
+.dark .ui.orange.progress .bar {
+    background-color: #ffd2b8 !important;
+}
+
+.dark .ui.orange.segment:not(.inverted) {
+    border-top-color: #ffd2b8 !important;
+}
+
+.dark .ui.blue.button,
+.dark .ui.blue.buttons .button,
+.dark .ui.blue.button:hover,
+.dark .ui.blue.button:focus,
+.dark .ui.blue.button:active,
+.dark .ui.blue.active.button,
+.dark .ui.blue.label {
+    background-color: #b8e4ff !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.blue.button:hover,
+.dark .ui.blue.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.blue.icon,
+.dark i.blue.icons,
+.dark .ui.blue.header,
+.dark .ui.blue.statistic > .value,
+.dark .ui.statistics .blue.statistic > .value,
+.dark .ui.blue.text {
+    color: #b8e4ff !important;
+}
+
+.dark .ui.blue.progress .bar {
+    background-color: #b8e4ff !important;
+}
+
+.dark .ui.blue.segment:not(.inverted) {
+    border-top-color: #b8e4ff !important;
+}
+
+.dark .ui.teal.button,
+.dark .ui.teal.buttons .button,
+.dark .ui.teal.button:hover,
+.dark .ui.teal.button:focus,
+.dark .ui.teal.button:active,
+.dark .ui.teal.active.button,
+.dark .ui.teal.label {
+    background-color: #b8f5f2 !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.teal.button:hover,
+.dark .ui.teal.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.teal.icon,
+.dark i.teal.icons,
+.dark .ui.teal.header,
+.dark .ui.teal.statistic > .value,
+.dark .ui.statistics .teal.statistic > .value,
+.dark .ui.teal.text {
+    color: #b8f5f2 !important;
+}
+
+.dark .ui.teal.progress .bar {
+    background-color: #b8f5f2 !important;
+}
+
+.dark .ui.teal.segment:not(.inverted) {
+    border-top-color: #b8f5f2 !important;
+}
+
+.dark .ui.violet.button,
+.dark .ui.purple.button,
+.dark .ui.violet.buttons .button,
+.dark .ui.purple.buttons .button,
+.dark .ui.violet.button:hover,
+.dark .ui.purple.button:hover,
+.dark .ui.violet.button:focus,
+.dark .ui.purple.button:focus,
+.dark .ui.violet.button:active,
+.dark .ui.purple.button:active,
+.dark .ui.violet.active.button,
+.dark .ui.purple.active.button,
+.dark .ui.violet.label,
+.dark .ui.purple.label {
+    background-color: #e3ccff !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.violet.button:hover,
+.dark .ui.purple.button:hover,
+.dark .ui.violet.buttons .button:hover,
+.dark .ui.purple.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.violet.icon,
+.dark i.purple.icon,
+.dark i.violet.icons,
+.dark i.purple.icons,
+.dark .ui.violet.header,
+.dark .ui.purple.header,
+.dark .ui.violet.statistic > .value,
+.dark .ui.purple.statistic > .value,
+.dark .ui.statistics .violet.statistic > .value,
+.dark .ui.statistics .purple.statistic > .value,
+.dark .ui.violet.text,
+.dark .ui.purple.text {
+    color: #e3ccff !important;
+}
+
+.dark .ui.violet.progress .bar,
+.dark .ui.purple.progress .bar {
+    background-color: #e3ccff !important;
+}
+
+.dark .ui.violet.segment:not(.inverted),
+.dark .ui.purple.segment:not(.inverted) {
+    border-top-color: #e3ccff !important;
+}
+
+.dark .ui.brown.button,
+.dark .ui.brown.buttons .button,
+.dark .ui.brown.button:hover,
+.dark .ui.brown.button:focus,
+.dark .ui.brown.button:active,
+.dark .ui.brown.active.button,
+.dark .ui.brown.label {
+    background-color: #ffc0d2 !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.brown.button:hover,
+.dark .ui.brown.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.brown.icon,
+.dark i.brown.icons,
+.dark .ui.brown.header,
+.dark .ui.brown.statistic > .value,
+.dark .ui.statistics .brown.statistic > .value,
+.dark .ui.brown.text {
+    color: #ffc0d2 !important;
+}
+
+.dark .ui.brown.progress .bar {
+    background-color: #ffc0d2 !important;
+}
+
+.dark .ui.brown.segment:not(.inverted) {
+    border-top-color: #ffc0d2 !important;
+}
+
+.dark .ui.grey.button,
+.dark .ui.grey.buttons .button,
+.dark .ui.grey.button:hover,
+.dark .ui.grey.button:focus,
+.dark .ui.grey.button:active,
+.dark .ui.grey.active.button,
+.dark .ui.grey.label {
+    background-color: #b3a7cb !important;
+    border-color: #433a55 !important;
+    color: #433a55 !important;
+    text-shadow: none;
+}
+
+.dark .ui.grey.button:hover,
+.dark .ui.grey.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.grey.icon,
+.dark i.grey.icons,
+.dark .ui.grey.header,
+.dark .ui.grey.statistic > .value,
+.dark .ui.statistics .grey.statistic > .value,
+.dark .ui.grey.text {
+    color: #b3a7cb !important;
+}
+
+.dark .ui.grey.progress .bar {
+    background-color: #b3a7cb !important;
+}
+
+.dark .ui.grey.segment:not(.inverted) {
+    border-top-color: #b3a7cb !important;
+}
+
+.dark .ui.black.button,
+.dark .ui.black.buttons .button,
+.dark .ui.black.button:hover,
+.dark .ui.black.button:focus,
+.dark .ui.black.button:active,
+.dark .ui.black.active.button,
+.dark .ui.black.label {
+    background-color: #433a55 !important;
+    border-color: #433a55 !important;
+    color: #ffffff !important;
+    text-shadow: none;
+}
+
+.dark .ui.black.button:hover,
+.dark .ui.black.buttons .button:hover {
+    filter: brightness(1.07);
+}
+
+.dark i.black.icon,
+.dark i.black.icons,
+.dark .ui.black.header,
+.dark .ui.black.statistic > .value,
+.dark .ui.statistics .black.statistic > .value,
+.dark .ui.black.text {
+    color: #433a55 !important;
+}
+
+.dark .ui.black.progress .bar {
+    background-color: #433a55 !important;
+}
+
+.dark .ui.black.segment:not(.inverted) {
+    border-top-color: #433a55 !important;
+}
+
+/* colored buttons with a dropdown arrow beside them (Cancel All, Retry All):
+   the two halves have no color name of their own, slskd colors them in line */
+.dark .ui.buttons > .ui.button[style*="background"],
+.dark .ui.buttons > .ui.dropdown.button[style*="background"] {
+    color: #433a55 !important;
+}
+
+.dark .ui.progress {
+    background-color: #4f4562;
+    border-color: #433a55;
+}
+
+.dark .ui.progress .bar {
+    background-color: #ffc0e5;
+}
+
+.dark .ui.progress .bar > .progress,
+.dark .ui.progress > .label {
+    color: #433a55;
+}
+
+.dark .ui.progress.success .bar {
+    background-color: #c8f7dc !important;
+}
+
+.dark .ui.progress.warning .bar {
+    background-color: #fff1b0 !important;
+}
+
+.dark .ui.progress.error .bar {
+    background-color: #ffb3c8 !important;
+}
+
+.dark .ui.label {
+    border-color: #433a55;
+}
+
+/* messages */
+.dark .ui.message {
+    background-color: #4f4562;
+    box-shadow: 0 0 0 1px #433a55 inset;
+    color: #ffd9ef;
+}
+
+.dark .ui.message .header {
+    color: #ffffff;
+}
+
+.dark .ui.negative.message,
+.dark .ui.error.message,
+.dark .ui.red.message {
+    background-color: #ffb3c833;
+    box-shadow: 0 0 0 1px #ffb3c899 inset;
+    color: #ffffff;
+}
+
+.dark .ui.warning.message,
+.dark .ui.yellow.message {
+    background-color: #fff1b02e;
+    box-shadow: 0 0 0 1px #fff1b099 inset;
+    color: #ffffff;
+}
+
+.dark .ui.positive.message,
+.dark .ui.success.message,
+.dark .ui.green.message {
+    background-color: #c8f7dc2e;
+    box-shadow: 0 0 0 1px #c8f7dc99 inset;
+    color: #ffffff;
+}
+
+.dark .ui.info.message,
+.dark .ui.blue.message {
+    background-color: #b8e4ff2e;
+    box-shadow: 0 0 0 1px #b8e4ff99 inset;
+    color: #ffffff;
+}
+
+.dark .ui.negative.message .header,
+.dark .ui.warning.message .header,
+.dark .ui.positive.message .header,
+.dark .ui.info.message .header {
+    color: #ffffff;
+}
+
+/* the text boxes with settings, state and logs (CodeMirror). its color class
+   names are made by the editor and can change with a slskd update; if they do,
+   only the words inside lose their nekozame colors */
+.dark .cm-editor {
+    background-color: #4f4562 !important;
+    color: #ffd9ef !important;
+}
+
+.dark .cm-editor .cm-content,
+.dark .cm-editor .cm-line,
+.dark .cm-editor .cm-scroller {
+    color: #ffd9ef;
+    caret-color: #ffc0e5;
+}
+
+.dark .cm-editor .cm-gutters {
+    background-color: #4f4562 !important;
+    border-color: #433a55 !important;
+    color: #a094b8 !important;
+}
+
+.dark .cm-editor .cm-activeLine,
+.dark .cm-editor .cm-activeLineGutter {
+    background-color: #685c7f66 !important;
+}
+
+.dark .cm-editor .cm-selectionBackground,
+.dark .cm-editor.cm-focused .cm-selectionBackground {
+    background-color: #7c6a9a !important;
+}
+
+.dark .cm-editor .cm-cursor {
+    border-left-color: #ffc0e5 !important;
+}
+
+.dark .cm-editor .ͼw { color: #d8cdec; }   /* punctuation, comments */
+.dark .cm-editor .ͼ12 { color: #ffc0e5; }   /* names of settings */
+.dark .cm-editor .ͼp { color: #e3ccff; }    /* true, false, null */
+.dark .cm-editor .ͼu { color: #fff1b0; }    /* numbers */
+.dark .cm-editor .ͼv { color: #c8f7dc; }      /* text in quotes */
